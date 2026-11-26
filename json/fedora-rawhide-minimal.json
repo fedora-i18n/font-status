@@ -2,7 +2,7 @@
     "id": "fedora",
     "version_id": "46",
     "pattern": "minimal",
-    "fq_id": "20261008041631",
+    "fq_id": "20261126063856",
     "fonts": [
         {
             "lang": "af",
@@ -1106,10 +1106,10 @@
             "lang": "he",
             "lang_name": "Hebrew",
             "alias": "monospace",
-            "file": "NotoSansHebrew[wght].ttf",
-            "family": "Noto Sans Hebrew",
-            "style": "Light",
-            "is_default": 1
+            "file": "CascadiaMono-Regular.otf",
+            "family": "Cascadia Mono",
+            "style": "Regular",
+            "is_default": 2
         },
         {
             "lang": "he",
