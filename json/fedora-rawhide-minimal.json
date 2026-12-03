@@ -2,7 +2,7 @@
     "id": "fedora",
     "version_id": "46",
     "pattern": "minimal",
-    "fq_id": "20261126063856",
+    "fq_id": "20261202195439",
     "fonts": [
         {
             "lang": "af",
@@ -35,10 +35,10 @@
             "lang": "af",
             "lang_name": "Afrikaans",
             "alias": "system-ui",
-            "file": "NotoSans[wght].ttf",
-            "family": "Noto Sans",
+            "file": "AdwaitaSans-Regular.ttf",
+            "family": "Adwaita Sans",
             "style": "Regular",
-            "is_default": 0
+            "is_default": 2
         },
         {
             "lang": "am",
@@ -1619,10 +1619,10 @@
             "lang": "ko",
             "lang_name": "Korean",
             "alias": "system-ui",
-            "file": "NotoSansCJK-VF.ttc",
-            "family": "Noto Sans CJK KR",
+            "file": "AdwaitaSans-Regular.ttf",
+            "family": "Adwaita Sans",
             "style": "Regular",
-            "is_default": 0
+            "is_default": 2
         },
         {
             "lang": "kw",
@@ -1871,10 +1871,10 @@
             "lang": "ml",
             "lang_name": "Malayalam",
             "alias": "system-ui",
-            "file": "RIT-MeeraNew.otf",
-            "family": "RIT Meera New",
+            "file": "AdwaitaSans-Regular.ttf",
+            "family": "Adwaita Sans",
             "style": "Regular",
-            "is_default": 0
+            "is_default": 2
         },
         {
             "lang": "mr",
